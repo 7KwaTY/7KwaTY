@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" role="img" aria-label="7KwaTY. I build software with AI, on my own PC.">
+<style>.r{fill:none;stroke:#FFB545;stroke-width:17;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0 100;animation:g 3.6s linear infinite}@keyframes g{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}text{font:600 31px "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#F3F1E7}@media(prefers-reduced-motion:reduce){.r{animation:none;display:none}}</style>
+<rect width="1280" height="440" rx="18" fill="#2A3FC4"/>
+<g transform="translate(118.8 82) scale(.84)">
+<path d="M0 0L135 0L50 250M207 0L207 250M207 150L337 0M247 104L337 250M409 95L451 250L497 130L543 250L585 95M781 95L781 250M781 140L741 95L687 112L657 172L687 234L741 250L781 205M853 0L1013 0M933 0L933 250M1085 0L1163 125L1241 0M1163 125L1163 250" fill="none" stroke="#F3F1E7" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="r" pathLength="100" style="animation-delay:-0s" d="M0 0L135 0L50 250"/>
+<path class="r" pathLength="100" style="animation-delay:-1.4s" d="M207 0L207 250"/>
+<path class="r" pathLength="100" style="animation-delay:-2.7s" d="M207 150L337 0"/>
+<path class="r" pathLength="100" style="animation-delay:-0.5s" d="M247 104L337 250"/>
+<path class="r" pathLength="100" style="animation-delay:-1.9s" d="M409 95L451 250L497 130L543 250L585 95"/>
+<path class="r" pathLength="100" style="animation-delay:-3.3s" d="M781 95L781 250"/>
+<path class="r" pathLength="100" style="animation-delay:-1s" d="M781 140L741 95L687 112L657 172L687 234L741 250L781 205"/>
+<path class="r" pathLength="100" style="animation-delay:-2.4s" d="M853 0L1013 0"/>
+<path class="r" pathLength="100" style="animation-delay:-0.2s" d="M933 0L933 250"/>
+<path class="r" pathLength="100" style="animation-delay:-1.5s" d="M1085 0L1163 125L1241 0"/>
+<path class="r" pathLength="100" style="animation-delay:-2.9s" d="M1163 125L1163 250"/>
+<g fill="#2A3FC4" stroke="#F3F1E7" stroke-width="17"><circle cx="0" cy="0" r="18"/><circle cx="50" cy="250" r="18"/><circle cx="207" cy="0" r="18"/><circle cx="207" cy="250" r="18"/><circle cx="337" cy="0" r="18"/><circle cx="337" cy="250" r="18"/><circle cx="409" cy="95" r="18"/><circle cx="497" cy="130" r="18"/><circle cx="585" cy="95" r="18"/><circle cx="781" cy="95" r="18"/><circle cx="781" cy="250" r="18"/><circle cx="657" cy="172" r="18"/><circle cx="853" cy="0" r="18"/><circle cx="1013" cy="0" r="18"/><circle cx="933" cy="250" r="18"/><circle cx="1085" cy="0" r="18"/><circle cx="1241" cy="0" r="18"/><circle cx="1163" cy="250" r="18"/></g>
+<circle cx="135" cy="0" r="33" fill="#FFB545"/></g>
+<text x="640" y="376" text-anchor="middle">I build software with AI, on my own PC.</text></svg>
