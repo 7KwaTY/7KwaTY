@@ -1,13 +1,24 @@
-<img src="hero.svg" alt="7KwaTY. I build software with AI, on my own PC." width="100%">
+<img src="banner.svg" alt="Building real software with AI agents. Systems programming, efficient models, open source." width="100%">
 
-### What I'm building
+### About
 
-<img src="rawafed.svg" alt="Rawafed: cable, Wi-Fi and a phone over USB flow into one network" width="100%">
+I work where AI agents meet systems programming. I set the goal and decide what is good enough; agents write the code and test it. Nothing counts as done until it has been measured.
 
-**Rawafed** is a Windows app written in Rust. Plug in a cable, join a Wi-Fi network, tether a phone, and it merges them into one main network, then spreads the connections of every program across all of them. No server, no subscription. It is coming here as open source.
+### Rawafed
 
-### In my lab
+**A network engine for Windows that turns every connection a PC has into one.** Written in Rust. The open-source release is on its way.
 
-**A local agent.** I run Hermes on a mixture-of-experts Qwen model, on my own machine. The current job is making it faster and lighter without losing accuracy.
+<img src="rawafed-results.svg" alt="Download speed with one network against all networks merged. Network lab: 76 to 115 Mbit/s. Real PC: 64 to 74 Mbit/s." width="100%">
 
-**Building with AI.** I choose what to build, steer the work and test it on real hardware. AI writes code alongside me.
+- Runs a userspace TCP/IP stack behind a virtual adapter, so every program is covered with no setup.
+- Learns the speed of each line, spreads connections to match, and rests a line that stops carrying data.
+- Splits a single download across all lines and carries on after a restart.
+- Tested in a simulated two-line network and on a real PC with three networks.
+
+### Focus
+
+- **Agentic engineering:** taking a product from an idea to tested, installable software with AI agents.
+- **Efficient inference:** making mixture-of-experts agents faster and lighter without losing accuracy.
+- **Open source:** tools that people can inspect, use and improve.
+
+I'm interested in working with teams that build AI agents and developer tools. To reach me, [open an issue here](https://github.com/7KwaTY/7KwaTY/issues).
