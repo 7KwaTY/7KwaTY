@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="Building real software with AI agents. Systems programming, efficient models, open source.">
+<style>text{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#F4F2EA}.h{font-size:64px;font-weight:600;letter-spacing:-1.5px}.s{font-size:27px;fill:#B9C1EE}.l{font-size:25px;font-weight:600}.p{fill:none;stroke:#FFB545;stroke-width:20;stroke-linecap:round;stroke-dasharray:0 100;animation:a 7s linear infinite}@keyframes a{to{stroke-dashoffset:-100}}@media(prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect width="1280" height="420" rx="14" fill="#18225F"/>
+<text class="h" x="72" y="180">Building real software</text><text class="h" x="72" y="256">with AI agents.</text>
+<text class="s" x="74" y="318">Systems programming, efficient models, open source.</text>
+<circle cx="1010" cy="210" r="122" fill="none" stroke="#5364D8" stroke-width="8"/>
+<path class="p" pathLength="100" d="M1010 88A122 122 0 0 1 1010 332A122 122 0 0 1 1010 88"/>
+<g fill="#18225F" stroke="#F4F2EA" stroke-width="9"><circle cx="1010" cy="88" r="15"/><circle cx="1132" cy="210" r="15"/><circle cx="1010" cy="332" r="15"/><circle cx="888" cy="210" r="15"/></g>
+<text class="l" x="1010" y="54" text-anchor="middle">Goal</text><text class="l" x="1166" y="219">Build</text><text class="l" x="1010" y="386" text-anchor="middle">Test</text><text class="l" x="854" y="219" text-anchor="end">Release</text></svg>
