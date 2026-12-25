@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" role="img" aria-label="Rawafed: cable, Wi-Fi and a phone over USB flow into one network">
+<style>.m{fill:none;stroke:#0F2A32;stroke-width:6;stroke-linecap:round;stroke-dasharray:14 52;opacity:.55;animation:f 1.5s linear infinite}@keyframes f{to{stroke-dashoffset:-66}}text{font:600 30px "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#F3F1E7}.b{font-size:54px}.s{font-size:24px;font-weight:400;fill:#A9C2C4}@media(prefers-reduced-motion:reduce){.m{animation:none}}</style>
+<rect width="1280" height="380" rx="18" fill="#0F2A32"/>
+<path d="M290 84C500 84 540 156 730 156H850" fill="none" stroke="#2FB6BF" stroke-width="60.8"/>
+<path d="M290 190C500 190 540 206 730 206H850" fill="none" stroke="#EBA13A" stroke-width="40.8"/>
+<path d="M290 296C500 296 540 240 730 240H850" fill="none" stroke="#A594E6" stroke-width="28.8"/>
+<path class="m" style="animation-duration:1.1s" d="M290 84C500 84 540 156 730 156H850"/>
+<path class="m" style="animation-duration:1.5s" d="M290 190C500 190 540 206 730 206H850"/>
+<path class="m" style="animation-duration:2s" d="M290 296C500 296 540 240 730 240H850"/>
+<text x="264" y="94" text-anchor="end">Cable</text>
+<text x="264" y="200" text-anchor="end">Wi-Fi</text>
+<text x="264" y="306" text-anchor="end">Phone over USB</text>
+<text class="b" x="884" y="196">Rawafed</text><text class="s" x="886" y="238">one network for the whole PC</text></svg>
