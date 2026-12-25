@@ -4,16 +4,17 @@
 
 I work where AI agents meet systems programming. I set the goal and decide what is good enough; agents write the code and test it. Nothing counts as done until it has been measured.
 
-### Rawafed
+### [Rawafed](https://github.com/7KwaTY/rawafed)
 
-**A network engine for Windows that turns every connection a PC has into one.** Written in Rust. The open-source release is on its way.
+**A network engine for Windows that turns every connection a PC has into one.** Written in Rust, open source under the MIT license.
 
 <img src="rawafed-results.svg" alt="Download speed with one network against all networks merged. Network lab: 76 to 115 Mbit/s. Real PC: 64 to 74 Mbit/s." width="100%">
 
 - Runs a userspace TCP/IP stack behind a virtual adapter, so every program is covered with no setup.
 - Learns the speed of each line, spreads connections to match, and rests a line that stops carrying data.
 - Splits a single download across all lines and carries on after a restart.
-- Tested in a simulated two-line network and on a real PC with three networks.
+- Tested for every change: a simulated two-line network with real packets, and a full run on real Windows.
+- Speaks 15 languages.
 
 ### Focus
 
